@@ -1,0 +1,46 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Telegram Gifts Hunter",
+  "version": "0.4.0",
+  "identifier": "com.giftshunter.desktop",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://127.0.0.1:5173",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../dist"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Telegram Gifts Hunter",
+        "width": 1280,
+        "height": 850,
+        "minWidth": 850,
+        "minHeight": 650,
+        "resizable": true
+      }
+    ],
+    "security": {
+      "csp": "default-src 'self'; img-src 'self' asset: http://asset.localhost https: data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; connect-src ipc: http://ipc.localhost https://partners.swiftgifts.tg https://portal-market.com"
+    }
+  },
+  "bundle": {
+    "active": true,
+    "targets": [
+      "nsis"
+    ],
+    "shortDescription": "Telegram NFT Gifts Hunter",
+    "longDescription": "Multi-marketplace Telegram collectible gifts monitor with price alerts.",
+    "category": "Utility",
+    "windows": {
+      "nsis": {
+        "displayLanguageSelector": true,
+        "languages": [
+          "English",
+          "Russian"
+        ]
+      }
+    },
+    "resources": []
+  }
+}
